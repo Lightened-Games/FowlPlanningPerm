@@ -1,0 +1,2 @@
+ambientCG assets (CC0 1.0, https://ambientcg.com; no attribution required).
+Downloaded 2026-11-21: Grass001, Grass004, Gravel022, Gravel040 (2K JPG); ARM packed locally (R=AO, G=Roughness, B=0).

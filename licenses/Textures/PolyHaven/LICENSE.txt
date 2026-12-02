@@ -1,0 +1,3 @@
+Poly Haven assets (CC0 1.0, https://polyhaven.com/license; no attribution required; AI use allowed).
+Downloaded 2026-11-21 via api.polyhaven.com: leafy_grass, gravel_road, brown_planks_07, brown_mud_02, dark_rock_02 (2K diff/nor_gl/arm jpg); HDRI greenwich_park_02 (2K hdr).
+HDRIs bell_park_dawn, autumn_park, belfast_sunset_puresky (2K hdr), 2026-11-21, CC0.

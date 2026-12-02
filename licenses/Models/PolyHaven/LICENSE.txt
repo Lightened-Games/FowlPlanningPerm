@@ -1,0 +1,22 @@
+Poly Haven models (https://polyhaven.com/models), CC0 1.0 Universal (public domain), https://polyhaven.com/license. Downloaded 2026-11-21 via api.polyhaven.com.
+jacaranda_tree
+island_tree_02
+tree_small_02
+shrub_02
+shrub_04
+shrub_01
+fern_02
+nettle_plant
+periwinkle_plant
+grass_bermuda_01
+moss_01
+boulder_01
+rock_07
+stone_01
+painted_wooden_bench
+metal_trash_can
+street_lamp_01
+CoffeeCart_01
+wooden_picnic_table
+tree_stump_01
+dead_tree_trunk
